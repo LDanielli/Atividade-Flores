@@ -1,0 +1,32 @@
+﻿@model List<Lulu.Models.Flor>
+
+<h2>Lista de Flores</h2>
+
+<table border="1">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Nome</th>
+            <th>Tipo</th>
+            <th>Espécie</th>
+            <th>Aroma</th>
+            <th>Tamanho</th>
+            <th>Valor</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @foreach (var flor in Model)
+        {
+            <tr>
+                <td>@flor.Florid</td>
+                <td>@flor.Nome</td>
+                <td>@flor.Tipo</td>
+                <td>@flor.Especie</td>
+                <td>@flor.Aroma</td>
+                <td>@flor.Tamanho</td>
+                <td>@flor.Valor</td>
+            </tr>
+        }
+    </tbody>
+</table>
